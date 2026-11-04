@@ -354,7 +354,6 @@ popup::part(content) {
   color: #FFFFFF !important;
   border: 1px solid #FFB900 !important;
   border-radius: 0 !important;
-  margin: 0 !important;
   box-shadow: none !important;
 }
 
@@ -554,9 +553,9 @@ popup > menuitem {
   background-color: transparent !important;
 }
 
-.subviewbutton:hover,
-.subviewbutton[focused],
-panel toolbarbutton:hover,
+.subviewbutton:not([disabled]):hover,
+.subviewbutton:not([disabled])[focused],
+panel toolbarbutton:not([disabled]):hover,
 #context-navigation > .menuitem-iconic[_moz-menuactive="true"]:not([disabled="true"]),
 menupopup:not(#ContentSelectDropdownPopup) > menu[_moz-menuactive="true"]:not([disabled="true"]),
 menupopup:not(#ContentSelectDropdownPopup) > menuitem[_moz-menuactive="true"]:not([disabled="true"]),
@@ -568,9 +567,9 @@ popup > menuitem[_moz-menuactive="true"]:not([disabled="true"]) {
   stroke: #000000 !important;
 }
 
-.subviewbutton:hover *,
-.subviewbutton[focused] *,
-panel toolbarbutton:hover *,
+.subviewbutton:not([disabled]):hover *,
+.subviewbutton:not([disabled])[focused] *,
+panel toolbarbutton:not([disabled]):hover *,
 #context-navigation > .menuitem-iconic[_moz-menuactive="true"]:not([disabled="true"]) > :is(.menu-text, .menu-accel, .menu-icon, .menu-highlightable-text, label, image, hbox),
 menupopup:not(#ContentSelectDropdownPopup) > menu[_moz-menuactive="true"]:not([disabled="true"]) > :is(.menu-text, .menu-accel, .menu-icon, .menu-highlightable-text, label, image, hbox),
 menupopup:not(#ContentSelectDropdownPopup) > menuitem[_moz-menuactive="true"]:not([disabled="true"]) > :is(.menu-text, .menu-accel, .menu-icon, .menu-highlightable-text, label, image, hbox),
@@ -688,27 +687,23 @@ toolbarseparator,
   border: 1px solid #FFB900 !important;
 }
 
+/* Paint on the host: URL tokens resolve relative to popup.css inside the shadow tree. */
 #autoscroller,
 .autoscroller {
   border-radius: 50% !important;
-  color: #FFB900 !important;
-  fill: #FFB900 !important;
-  -moz-context-properties: fill, fill-opacity !important;
-  --autoscroll-background-image: url("img/autoscroll.svg") !important;
-  background-image: var(--autoscroll-background-image) !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  --panel-background: transparent !important;
+  --panel-border-radius: 50% !important;
+  --panel-background-color: transparent !important;
+  background: #000000 url("img/autoscroll.svg") no-repeat center !important;
 }
 
 #autoscroller[scrolldir="NS"],
 .autoscroller[scrolldir="NS"] {
-  --autoscroll-background-image: url("img/autoscroll-vertical.svg") !important;
+  background-image: url("img/autoscroll-vertical.svg") !important;
 }
 
 #autoscroller[scrolldir="EW"],
 .autoscroller[scrolldir="EW"] {
-  --autoscroll-background-image: url("img/autoscroll-horizontal.svg") !important;
+  background-image: url("img/autoscroll-horizontal.svg") !important;
 }
 
 notification-message,
@@ -717,4 +712,13 @@ notificationbox,
   background-color: #000 !important;
   color: #FFFFFF !important;
   border-color: #332500 !important;
+}
+
+/* Warning and critical bars keep Firefox's message-bar color. */
+notification-message:is([type="warning"], [type="critical"]) {
+  background-color: var(--message-bar-background-color) !important;
+}
+
+#nav-bar-customization-target>.unified-extensions-item {
+  filter: saturate(0%) brightness(120%) !important;
 }

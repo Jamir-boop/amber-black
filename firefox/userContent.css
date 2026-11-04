@@ -69,7 +69,6 @@ textarea,
     --button-border-color: var(--amber-border) !important;
     --button-border-color-hover: var(--amber-accent) !important;
     --button-border-color-active: var(--amber-accent) !important;
-    --button-border-color-primary: var(--amber-accent) !important;
     --input-text-background-color: var(--amber-bg) !important;
     --input-text-color: var(--amber-text) !important;
     --link-color: var(--amber-accent) !important;
@@ -117,6 +116,7 @@ textarea,
     --newtab-wordmark-color: #FFFFFF !important;
   }
 
+  :root,
   html,
   body,
   #root,
@@ -133,6 +133,7 @@ textarea,
   button,
   input,
   select,
+  table,
   textarea,
   menulist,
   richlistitem,
@@ -149,7 +150,7 @@ textarea,
   a:visited,
   .text-link,
   .link {
-    color: #FFB900 !important;
+    color: #FFB900;
   }
 
   p,
@@ -171,7 +172,7 @@ textarea,
     color: inherit;
   }
 
-  button,
+  button:not(.toggle-button),
   input:not([type="checkbox"], [type="radio"]),
   select,
   textarea,
@@ -198,7 +199,7 @@ textarea,
     border-color: #FFB900 !important;
   }
 
-  button:hover:not(:disabled):not([disabled="true"]),
+  button:not(.toggle-button):hover:not(:disabled):not([disabled="true"]),
   richlistitem:hover,
   tr:hover,
   .list-item:hover,
@@ -274,7 +275,7 @@ textarea,
   }
 
   [selected],
-  .selected,
+  .selected:not(.info-groups),
   [aria-selected="true"],
   .category[selected],
   richlistitem[selected],
@@ -286,7 +287,7 @@ textarea,
     stroke: #000000 !important;
   }
 
-  :is([selected], .selected, [aria-selected="true"], .category[selected], richlistitem[selected], tr[selected])
+  :is([selected], .selected:not(.info-groups), [aria-selected="true"], .category[selected], richlistitem[selected], tr[selected])
     :not(button, input, select, textarea, menulist, moz-button,
       :is(button, input, select, textarea, menulist, moz-button) *) {
     color: #000000 !important;
@@ -324,5 +325,13 @@ textarea,
     color: currentColor !important;
     fill: currentColor !important;
     stroke: currentColor !important;
+  }
+
+  .default-button {
+    border: 1px solid #332500 !important;
+  }
+
+  .cpu {
+    --bar-color: #664A00 !important;
   }
 }
