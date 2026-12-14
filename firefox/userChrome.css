@@ -155,6 +155,19 @@ toolbarbutton:active > *,
   border-radius: 0 !important;
 }
 
+#tabbrowser-tabs[orient="horizontal"] tab-split-view-wrapper {
+  border-radius: 0 !important;
+
+  &:not([dragover-groupTarget], [multiselected]:is([small-stack], [big-stack])) {
+    background: transparent !important;
+    outline: none !important;
+  }
+
+  .tabbrowser-tab:last-child {
+    border-inline-start: none !important;
+  }
+}
+
 .tabbrowser-tab:not([selected="true"]) {
   color: #A0A0A0 !important;
 }

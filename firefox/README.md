@@ -63,7 +63,8 @@ Restart Firefox.
 
 - Black browser chrome and Firefox panels.
 - White toolbar icons.
-- Transparent active tabs with amber border.
+- Black active tabs with an amber bottom border.
+- Split tabs look like regular tabs with no divider.
 - Amber hover states at low opacity.
 - Amber-black URL bar, search bar, find bar, and selection colors.
 - Amber-black native context menu styling where Firefox profile CSS permits it.
