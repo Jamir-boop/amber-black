@@ -34,6 +34,7 @@ profile. These guides do not change the application themes.
 | Global websites | [`global-userstyle/global-style.styl`](global-userstyle/global-style.styl) | Stylus userstyle with optional font and CRT settings |
 | Global font | [`global-userstyle/global-font-only.styl`](global-userstyle/global-font-only.styl) | Font-only Stylus userstyle |
 | Glow | [`glow/amber-black.json`](glow/amber-black.json) | Glamour JSON stylesheet for markdown rendering |
+| GNOME GDM | [`gnome-gdm/install.sh`](gnome-gdm/install.sh) | Checked OLED login and lock-screen builder for GNOME 48 |
 | micro | [`micro/amber-black.micro`](micro/amber-black.micro) | micro colorscheme |
 | OpenCode | [`opencode-cli/amber-black.json`](opencode-cli/amber-black.json) | OpenCode JSON theme |
 | Typora | [`typora/amber-black.css`](typora/amber-black.css) | Markdown editor theme with a block caret |
@@ -42,6 +43,11 @@ profile. These guides do not change the application themes.
 ## Installation
 
 See [installation instructions](INSTALLATION.md).
+
+- GNOME GDM: run `gnome-gdm/install.sh check`, then `gnome-gdm/install.sh install`.
+  The install command makes a stock backup and requests system authorization. It
+  does not restart GDM. Use `gnome-gdm/install.sh restore` from the desktop or a
+  TTY to undo it.
 
 ## License
 
