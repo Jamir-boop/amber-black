@@ -10,6 +10,11 @@
 - Glow: run `glow -s glow/amber-black.json`, or copy the file to
   `~/.config/glow/styles/` (`%LOCALAPPDATA%\glow\styles\` on Windows) and set
   `style: "<path to amber-black.json>"` in `glow.yml`.
+- Pi: copy `pi/amber-black.json` to `~/.pi/agent/themes/amber-black.json`
+  (or `$PI_CODING_AGENT_DIR/themes/amber-black.json` when that variable is set).
+  If Pi is running, run `/reload`, then select `amber-black` under `/settings` →
+  Theme. To preview without changing settings, run
+  `pi --theme ./pi/amber-black.json --use-theme amber-black`.
 - Typora: copy `typora/amber-black.css` into the themes directory
   (`%APPDATA%\Typora\themes\` on Windows, `~/.config/Typora/themes/` on Linux,
   `~/Library/Application Support/abnerworks.Typora/themes/` on macOS), restart
