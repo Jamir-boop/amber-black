@@ -36,6 +36,7 @@ profile. These guides do not change the application themes.
 | Glow | [`glow/amber-black.json`](glow/amber-black.json) | Glamour JSON stylesheet for markdown rendering |
 | GNOME GDM | [`gnome-gdm/install.sh`](gnome-gdm/install.sh) | Checked OLED login and lock-screen builder for GNOME 48 |
 | micro | [`micro/amber-black.micro`](micro/amber-black.micro) | micro colorscheme |
+| MiniMax Code | [`mcode/amber-black.json`](mcode/amber-black.json) | MiniMax Code TUI custom palette and syntax theme |
 | OpenCode | [`opencode-cli/amber-black.json`](opencode-cli/amber-black.json) | OpenCode JSON theme |
 | Pi | [`pi/amber-black.json`](pi/amber-black.json) | Pi terminal and HTML export theme |
 | Typora | [`typora/amber-black.css`](typora/amber-black.css) | Markdown editor theme with a block caret |

@@ -5,6 +5,16 @@
   `theme = "amber-black"` under `[tui]` in `$CODEX_HOME/config.toml`.
 - Stylus themes: create a new Stylus userstyle and import the corresponding
   `.styl` source.
+- MiniMax Code 0.5.2 or later: copy `mcode/amber-black.json` to `tui/themes/`
+  under `$MINIMAX_DATA_DIR` (default `~/.minimax/tui/themes/`). In MCode, run
+  `/theme`, select Amber Black, choose Dark (pinned), and press Enter. Pinning
+  Dark prevents the missing light variant from using the default light palette.
+  The selection is saved in `tui/tui-settings.json`, and later theme-file edits
+  hot-reload. MCode inherits the main background from the terminal; set it to
+  `#000000` for Amber Black. Exact hex colors need truecolor; ANSI16 uses the
+  terminal's semantic palette mappings. Selection remains foreground-based
+  because MCode has no selected-row background/ink pair. `/context` also reuses
+  theme roles, so some categories have the same color with this theme.
 - micro: copy `amber-black.micro` into the micro colorschemes directory and
   select `amber-black` as the colorscheme.
 - Glow: run `glow -s glow/amber-black.json`, or copy the file to
